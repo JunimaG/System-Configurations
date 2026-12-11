@@ -1,0 +1,115 @@
+{
+    // Personalización Visual:
+    "window.zoomLevel": 0,                                  // Zoom por defecto (100%)
+    "workbench.colorTheme": "One Dark Pro Mix",             // Tema oscuro estilo Atom
+    "workbench.iconTheme": "material-icon-theme",           // Iconos modernos de Material Design
+    "window.menuBarVisibility": "compact",                  // Menú en forma compacta
+    // Tipografia:
+    "editor.fontFamily": "'Cascadia Code', 'Fira Code', monospace",            // Fuente con ligaduras
+    "editor.fontLigatures": true,                           // Activa ligaduras (-> se convierte en una flecha)
+    "editor.fontSize": 14,                                  // Tamaño de la fuente
+    "editor.lineHeight": 24,                                // Altura de línea (más minimalista y legible)
+    "editor.fontWeight": "400",                             // Grosor normal (o "500" para semi-negrita)
+    "editor.letterSpacing": 0.5,                            // Espaciado entre letras
+    // Colores de entorno:                                  
+    "workbench.colorCustomizations": {                      
+        "editor.background": "#1a1a1a",                       // Fondo del editor
+        "editor.lineHighlightBackground": "#2a2a2a",          // Color de la línea donde está el cursor
+        // Colores de la terminal integrada:                       
+        "terminal.background": "#1a1a1a",                     
+        "terminal.foreground": "#dddddd",                    
+        "terminal.ansiGreen": "#98c379",                      // Color para los comandos exitosos en zsh
+        "terminal.ansiBlue": "#61afef",                       // Color para los directorios
+        // Colores del título de la ventana:
+        "titleBar.activeBackground": "#1a1a1a",
+        "titleBar.activeForeground": "#cccccc",
+    },
+    // Colores del código:
+    "editor.tokenColorCustomizations": {
+        "comments": "#5a5a5a",                            // Comentarios en gris tenue
+        "keywords": "#c678dd",                            // Palabras clave (if, for) en morado
+        "functions": "#61afef",                           // Nombres de funciones en azul
+        "strings": "#98c379",                             // Strings en verde
+        "numbers": "#d19a66",                             // Números en naranja
+    },                                                       
+    // Configuración del cursor:
+    "editor.cursorStyle": "line",                           // Estilo: line, block, line-thin, etc.
+    "editor.cursorBlinking": "phase",                       // Parpadeo: smooth, phase, expand, solid
+    "editor.cursorSmoothCaretAnimation": "on",              // Animación suave al mover el cursor
+    "editor.cursorWidth": 2,                                // Grosor del cursor (si es line)
+    // Organización del Espacio de Trabajo:                 
+    "workbench.sideBar.location": "right",                  // Barra lateral a la derecha
+    "workbench.editor.showTabs": "single",                  // Una sola fila de pestañas
+    "workbench.activityBar.location": "hidden",             // OCULTA la barra de actividades (iconos)
+    "workbench.statusBar.visible": false,                   // OCULTA la barra de estado (abajo)
+    // Configuración del Editor:                            
+    "editor.minimap.enabled": false,                        // Sin minimapa
+    "editor.scrollbar.vertical": "hidden",                  // Scroll vertical oculto
+    "editor.overviewRulerBorder": false,                    // Sin borde en la regla               
+    "editor.hideCursorInOverviewRuler": true,               // Cursor oculto en regla
+    "editor.guides.indentation": false,                     // Sin guías de indentación
+    "editor.matchBrackets": "never",                        // Sin resaltar pares de brackets
+    "editor.glyphMargin": false,                            // Sin margen para iconos
+    "breadcrumbs.enabled": false,                           // Sin ruta de navegación
+    // Comportamiento y Extensiones:                        
+    "editor.formatOnSave": true,                            // Formatea al guardar
+    // Config específica para Python:                       
+    "[python]": {     
+        // Formateo:                                      
+        "editor.formatOnPaste": true,                       // Formatea al pegar
+        "editor.formatOnSave": true,                        // Formatea automáticamente al guardar
+        "editor.formatOnType": false,                       // Formatea mientras escribes (puede ser molesto)
+        "editor.defaultFormatter": "ms-python.black-formatter",   // Usa Black como formateador
+        // Linting
+        "python.linting.enabled": true,
+        "python.linting.flake8Enabled": true,
+        "python.linting.flake8Args": [
+            "--max-line-length=88",
+            "--ignore=E203,W503"
+        ],
+        // Estilo:
+        "editor.rulers": [88],
+        "files.insertFinalNewline": true,
+        "files.trimTrailingWhitespace": true,
+        // Análisis:
+        "python.analysis.typeCheckingMode": "basic",
+        "python.analysis.autoImportCompletions": true,
+        "python.analysis.inlayHints.variableTypes": true,
+        // Imports:
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        },
+        // Testing:
+        "python.testing.pytestEnabled": true,
+        "python.testing.pytestArgs": ["tests"],
+        // Entorno:
+        "python.terminal.activateEnvironment": true,
+        "python.terminal.shellIntegration.enabled": true
+    },                
+    // Config específica para C, C++:
+    "[cpp]": {
+        // Formateo:
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        "editor.formatOnSave": true,
+        "editor.formatOnPaste": false,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+     },
+    "[c]": {
+        // Formateo:
+        "editor.defaultFormatter": "ms-vscode.cpptools",
+        "editor.formatOnSave": true,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+     },
+    "indenticator.width": 0.1,                              // Extensión: indicador de indentación
+    "indenticator.color.dark": "rgba(255,255,255,0.1)",     // Color muy sutil
+    // Terminal:   
+    "terminal.integrated.defaultProfile.linux": "zsh",      // Terminal con zsh                          
+    "terminal.integrated.fontSize": 13,                         
+    "terminal.integrated.lineHeight": 1.2,                   
+    "terminal.integrated.letterSpacing": 0.5,                
+    "terminal.integrated.cursorStyle": "underline",         // Cursor en forma de subrayado
+    "terminal.integrated.cursorBlinking": true,
+    "workbench.editor.enablePreview": false, 
+}
