@@ -1,0 +1,165 @@
+=================================================================
+COMANDOS ESENCIALES DE FEDORA LINUX
+=================================================================
+
+=========================
+GESTIÓN DE PAQUETES (DNF)
+=========================
+
+sudo dnf update                         Actualizar sistema
+sudo dnf upgrade                        Actualizar paquetes
+sudo dnf install <paquete>              Instalar paquete
+sudo dnf remove <paquete>               Eliminar paquete
+sudo dnf search <patrón>                Buscar paquetes
+dnf info <paquete>                      Información del paquete
+sudo dnf repolist                       Listar repositorios
+sudo dnf config-manager --add-repo <url> Añadir repositorio
+sudo dnf clean all                      Limpiar cache
+sudo dnf autoremove                     Eliminar paquetes no usados
+sudo dnf dist-upgrade                   Actualización de distribución
+sudo dnf upgrade --refresh              Actualizar con refresco
+
+=========================
+ARCHIVOS Y DIRECTORIOS
+=========================
+
+pwd                                     Mostrar directorio actual
+ls                                      Listar archivos
+ls -la                                  Listar con detalles
+cd <directorio>                         Cambiar directorio
+cd ~                                    Ir al home
+cd ..                                   Subir un nivel
+mkdir <directorio>                      Crear directorio
+rmdir <directorio>                      Eliminar directorio vacío
+rm -r <directorio>                      Eliminar directorio y contenido
+cp <origen> <destino>                   Copiar archivo
+mv <origen> <destino>                   Mover/renombrar
+touch <archivo>                         Crear archivo vacío
+
+=========================
+PERMISOS Y PROPIEDAD
+=========================
+
+chmod <permisos> <archivo>              Cambiar permisos
+chown <usuario:grupo> <archivo>         Cambiar propietario
+sudo chown -R usuario:grupo <dir>       Cambiar recursivamente
+
+=========================
+PROCESOS
+=========================
+
+ps aux                                  Listar procesos
+top                                     Monitor de procesos en tiempo real
+htop                                    Top mejorado (instalar primero)
+kill <PID>                              Terminar proceso
+kill -9 <PID>                           Forzar terminación
+pkill <nombre>                          Terminar por nombre
+
+=========================
+RED
+=========================
+
+ip addr                                 Mostrar interfaces de red
+ping <host>                             Probar conectividad
+ss -tulpn                               Puertos abiertos
+curl <url>                              Transferir datos de URL
+wget <url>                              Descargar archivos
+
+=========================
+USUARIOS Y GRUPOS
+=========================
+
+sudo useradd <usuario>                  Crear usuario
+sudo userdel <usuario>                  Eliminar usuario
+sudo passwd <usuario>                   Cambiar contraseña
+sudo groupadd <grupo>                   Crear grupo
+sudo usermod -aG <grupo> <usuario>      Añadir usuario a grupo
+
+=========================
+SYSTEMD (SERVICIOS)
+=========================
+
+sudo systemctl start <servicio>         Iniciar servicio
+sudo systemctl stop <servicio>          Detener servicio
+sudo systemctl restart <servicio>       Reiniciar servicio
+sudo systemctl status <servicio>        Estado del servicio
+sudo systemctl enable <servicio>        Habilitar al inicio
+sudo systemctl disable <servicio>       Deshabilitar al inicio
+
+=========================
+INFORMACIÓN DEL SISTEMA
+=========================
+
+uname -a                                Información del kernel
+cat /etc/fedora-release                 Versión de Fedora
+free -h                                 Memoria disponible
+df -h                                   Espacio en disco
+lscpu                                   Información de CPU
+sestatus                                Estado de SELinux
+getenforce                              Modo SELinux actual
+
+=========================
+BÚSQUEDA Y TEXTO
+=========================
+
+grep <patrón> <archivo>                 Buscar texto en archivo
+find <dir> -name <patrón>               Buscar archivos
+locate <patrón>                         Buscar archivos (más rápido)
+cat <archivo>                           Mostrar contenido completo
+less <archivo>                          Mostrar contenido paginado
+head <archivo>                          Mostrar primeras líneas
+tail <archivo>                          Mostrar últimas líneas
+
+=========================
+COMPRIMIDOS
+=========================
+
+tar -czf archivo.tar.gz <dir>           Comprimir tar.gz
+tar -xzf archivo.tar.gz                 Extraer tar.gz
+zip archivo.zip <archivos>              Comprimir zip
+unzip archivo.zip                       Extraer zip
+
+=========================
+PRIVILEGIOS
+=========================
+
+sudo <comando>                          Ejecutar como root
+su -                                    Cambiar a usuario root
+exit                                    Salir de sesión root
+sudo -i                                 Iniciar shell interactivo como root
+
+=========================
+FLATPAK Y SNAP
+=========================
+
+flatpak install <app>                   Instalar con Flatpak
+flatpak update                          Actualizar Flatpaks
+flatpak list                            Listar Flatpaks instalados
+sudo dnf install snapd                  Instalar Snap
+sudo snap install <app>                 Instalar con Snap
+
+=========================
+FIREWALL (FIREWALLD)
+=========================
+
+sudo firewall-cmd --state               Estado del firewall
+sudo firewall-cmd --list-all            Listar reglas
+sudo firewall-cmd --add-port=puerto/tcp --permanent  Abrir puerto
+sudo firewall-cmd --reload              Recargar configuración
+
+=========================
+LOGS DEL SISTEMA
+=========================
+
+journalctl                              Ver logs del sistema
+journalctl -f                           Seguir logs en tiempo real
+journalctl -u <servicio>                Logs de servicio específico
+
+=========================
+SELINUX
+=========================
+
+setenforce 0                            Desactivar SELinux temporalmente
+setenforce 1                            Activar SELinux temporalmente
+===============================================================================================
+

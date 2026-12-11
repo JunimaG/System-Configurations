@@ -1,0 +1,271 @@
+======================================================================
+                    COMANDOS BÁSICOS DE GNU OCTAVE
+======================================================================
+
+==================== COMANDOS BÁSICOS E INICIALES ====================
+
+octave                    # Iniciar Octave
+exit                      # Salir de Octave
+quit                      # Salir de Octave (alternativo)
+help comando              # Ayuda sobre un comando
+doc comando               # Documentación completa
+lookfor palabra           # Buscar funciones relacionadas
+ver                       # Información de versión
+clc                       # Limpiar pantalla
+clear                     # Limpiar variables
+clear all                 # Limpiar todas las variables
+close all                 # Cerrar todas las figuras
+
+==================== VARIABLES Y ASIGNACIONES ====================
+
+a = 5                     # Asignación simple
+x = y = 0                 # Asignación múltiple
+who                       # Mostrar variables existentes
+whos                      # Variables con detalles
+clear variable            # Eliminar variable específica
+save archivo.mat          # Guardar workspace
+load archivo.mat          # Cargar workspace
+ans                       # Última respuesta no asignada
+
+==================== VECTORES Y MATRICES ====================
+
+A = [1 2 3; 4 5 6]       # Matriz 2x3 (filas separadas por ;)
+v = 1:5                   # Vector [1 2 3 4 5]
+v = 1:0.5:3               # [1 1.5 2 2.5 3]
+zeros(3,3)                # Matriz de ceros 3x3
+ones(2,4)                 # Matriz de unos 2x4
+eye(3)                    # Matriz identidad 3x3
+rand(3,2)                 # Matriz aleatoria 3x2 (uniforme)
+randn(3,2)                # Matriz aleatoria normal
+linspace(0,10,5)          # 5 puntos entre 0 y 10
+logspace(0,2,5)           # 5 puntos logarítmicos
+A(i,j)                    # Acceder elemento fila i, columna j
+A(:,j)                    # Toda la columna j
+A(i,:)                    # Toda la fila i
+A(end,:)                  # Última fila
+A(2:4,3:6)                # Submatriz
+
+==================== OPERACIONES MATEMÁTICAS ====================
+
++ - * / ^                 # Operaciones básicas
+.* ./ .^                  # Operaciones elemento a elemento
+A'                        # Transpuesta
+A\b                       # Resolver sistema Ax = b
+inv(A)                    # Inversa de matriz
+det(A)                    # Determinante
+eig(A)                    # Valores propios y vectores
+sum(A)                    # Suma de elementos
+prod(A)                   # Producto de elementos
+mean(A)                   # Promedio
+std(A)                    # Desviación estándar
+max(A)                    # Valor máximo
+min(A)                    # Valor mínimo
+length(v)                 # Longitud de vector
+size(A)                   # Dimensiones de matriz
+norm(v)                   # Norma vectorial
+trace(A)                  # Traza de matriz
+rank(A)                   # Rango de matriz
+cond(A)                   # Número de condición
+diag(A)                   # Diagonal de matriz
+triu(A)                   # Triangular superior
+tril(A)                   # Triangular inferior
+reshape(A,m,n)            # Cambiar dimensiones
+repmat(A,m,n)             # Repetir matriz
+
+==================== FUNCIONES MATEMÁTICAS ====================
+
+abs(x)                    # Valor absoluto
+sqrt(x)                   # Raíz cuadrada
+sin(x), cos(x), tan(x)    # Trigonométricas
+asin(x), acos(x), atan(x) # Trigonométricas inversas
+sinh(x), cosh(x), tanh(x) # Hiperbólicas
+exp(x)                    # Exponencial e^x
+log(x)                    # Logaritmo natural
+log10(x)                  # Logaritmo base 10
+log2(x)                   # Logaritmo base 2
+round(x)                  # Redondeo
+floor(x)                  # Suelo (redondeo hacia abajo)
+ceil(x)                   # Techo (redondeo hacia arriba)
+fix(x)                    # Redondeo hacia cero
+rem(x,y)                  # Resto de división
+mod(x,y)                  # Módulo
+sign(x)                   # Signo (-1,0,1)
+
+==================== GRÁFICOS 2D ====================
+
+plot(x,y)                 # Gráfico básico
+plot(x,y,'r--')           # Línea roja discontinua
+plot(x1,y1,x2,y2)         # Múltiples curvas
+xlabel('Texto')           # Etiqueta eje X
+ylabel('Texto')           # Etiqueta eje Y
+title('Texto')            # Título
+grid on                   # Activar cuadrícula
+grid off                  # Desactivar cuadrícula
+legend('curva1','curva2') # Leyenda
+hold on                   # Mantener gráfico
+hold off                  # Liberar gráfico
+subplot(2,2,1)            # Subgráficos (filas,cols,pos)
+figure(n)                 # Crear/seleccionar figura
+close(n)                  # Cerrar figura n
+scatter(x,y)              # Diagrama de dispersión
+hist(x)                   # Histograma
+bar(y)                    # Gráfico de barras
+pie(x)                    # Gráfico de torta
+stem(x,y)                 # Gráfico de tallo
+stairs(x,y)               # Gráfico escalonado
+loglog(x,y)               # Escala log-log
+semilogx(x,y)             # Escala log en X
+semilogy(x,y)             # Escala log en Y
+errorbar(x,y,e)           # Barras de error
+
+==================== GRÁFICOS 3D ====================
+
+mesh(X,Y,Z)               # Malla 3D
+surf(X,Y,Z)               # Superficie 3D
+contour(Z)                # Curvas de nivel
+contourf(Z)               # Curvas de nivel rellenas
+surfc(X,Y,Z)              # Superficie con contorno
+meshgrid(x,y)             # Crear malla para gráficos 3D
+view(azimut,elevacion)    # Cambiar vista
+colormap hot              # Mapa de colores
+colorbar                  # Barra de colores
+shading interp            # Sombreado interpolado
+quiver(X,Y,U,V)           # Campo vectorial 2D
+quiver3(X,Y,Z,U,V,W)      # Campo vectorial 3D
+
+==================== PROGRAMACIÓN ====================
+
+return                   # Retornar de función
+break                    # Salir de bucle
+continue                 # Saltar iteración
+pause(n)                 # Pausa n segundos
+input('mensaje')         # Entrada de usuario
+disp('texto')            # Mostrar texto
+fprintf('valor = %f\n',x) # Impresión formateada
+
+==================== MANIPULACIÓN DE DATOS ====================
+
+find(condicion)          # Encontrar índices
+unique(A)                # Valores únicos
+sort(A)                  # Ordenar ascendente
+sort(A,'descend')        # Ordenar descendente
+sortrows(A,col)          # Ordenar filas por columna
+cumsum(A)                # Suma acumulativa
+cumprod(A)               # Producto acumulativo
+diff(A)                  # Diferencias
+isnan(A)                 # Detectar NaN
+isfinite(A)              # Detectar finitos
+A(A<0) = 0              # Reemplazar elementos que cumplen
+flipud(A)                # Voltear arriba/abajo
+fliplr(A)                # Voltear izquierda/derecha
+rot90(A)                 # Rotar 90 grados
+
+==================== ESTADÍSTICAS ====================
+
+mean(A)                  # Media aritmética
+median(A)                # Mediana
+mode(A)                  # Moda
+var(A)                   # Varianza
+std(A)                   # Desviación estándar
+corrcoef(A)              # Correlación
+cov(A)                   # Covarianza
+prctile(A,p)             # Percentiles
+skewness(A)              # Asimetría
+kurtosis(A)              # Curtosis
+rand(m,n)                # Números aleatorios uniformes
+randn(m,n)               # Números aleatorios normales
+
+==================== ÁLGEBRA LINEAL ====================
+
+A\b                      # Resolver Ax = b
+inv(A)                   # Inversa
+pinv(A)                  # Pseudoinversa
+det(A)                   # Determinante
+eig(A)                   # Valores propios
+eig(A,B)                 # Valores propios generalizados
+svd(A)                   # Descomposición SVD
+qr(A)                    # Factorización QR
+lu(A)                    # Factorización LU
+chol(A)                  # Factorización Cholesky
+null(A)                  # Espacio nulo
+orth(A)                  # Ortonormalización
+rref(A)                  # Forma escalonada reducida
+
+==================== PROCESAMIENTO DE SEÑALES ====================
+
+fft(x)                   # Transformada rápida de Fourier
+ifft(x)                  # Transformada inversa
+fft2(A)                  # FFT 2D
+ifft2(A)                 # IFFT 2D
+conv(u,v)                # Convolución
+deconv(b,a)              # Deconvolución
+filter(b,a,x)            # Filtrado digital
+fftfilt(b,x)             # Filtrado por FFT
+hilbert(x)               # Transformada de Hilbert
+
+==================== ECUACIONES DIFERENCIALES ====================
+
+ode45(@f,tspan,y0)       # Resolver EDO (Runge-Kutta)
+ode23(@f,tspan,y0)       # EDO (método más simple)
+ode113(@f,tspan,y0)      # EDO (paso variable)
+bvp4c(@ode,@bc,solinit)  # Problemas de frontera
+pdepe(m,@pde,@bc,ic,x,t) # EDP parabólicas
+
+==================== OPTIMIZACIÓN ====================
+
+fzero(@f,x0)             # Encontrar raíz de función
+fminbnd(@f,a,b)          # Minimizar en intervalo [a,b]
+fminsearch(@f,x0)        # Minimización sin restricciones
+fsolve(@f,x0)            # Resolver sistema ecuaciones
+quad(@f,a,b)             # Integración numérica
+quadgk(@f,a,b)           # Integración adaptativa
+trapz(x,y)               # Integración trapezoidal
+polyfit(x,y,n)           # Ajuste polinomial
+interp1(x,y,xi)          # Interpolación 1D
+interp2(X,Y,Z,xi,yi)     # Interpolación 2D
+
+==================== ENTRADA/SALIDA DE ARCHIVOS ====================
+
+pwd                      # Directorio actual
+cd directorio            # Cambiar directorio
+ls                       # Listar archivos (Linux/Mac)
+dir                      # Listar archivos (Windows)
+mkdir nombre             # Crear directorio
+save archivo.mat         # Guardar workspace
+load archivo.mat         # Cargar workspace
+dlmwrite('datos.txt',A)  # Guardar matriz en texto
+csvwrite('datos.csv',A)  # Guardar CSV
+csvread('datos.csv')     # Leer CSV
+fopen('archivo.txt','r') # Abrir archivo (r=leer, w=escribir)
+fclose(fid)              # Cerrar archivo
+fprintf(fid,'%f',x)      # Escribir con formato
+fscanf(fid,'%f')         # Leer con formato
+textread('archivo.txt','%f') # Leer texto (legacy)
+
+==================== DEPURACIÓN ====================
+
+dbstop if error          # Pausar en error
+dbstop in funcion        # Pausar en función
+dbstop at linea          # Punto de interrupción en línea
+dbcont                   # Continuar
+dbstep                   # Paso a paso
+dbquit                   # Salir de debug
+dbstack                  # Mostrar pila de llamadas
+keyboard                 # Entrar en modo debug interactivo
+
+==================== SISTEMA Y UTILERÍAS ====================
+
+system('comando')        # Ejecutar comando del sistema
+tic                      # Iniciar cronómetro
+toc                      # Mostrar tiempo transcurrido
+clock                    # Fecha y hora actual
+date                     # Fecha actual
+computer                 # Tipo de sistema operativo
+version                  # Versión de Octave
+isempty(A)               # Verificar si está vacío
+isnumeric(A)             # Verificar si es numérico
+isvector(v)              # Verificar si es vector
+ismatrix(A)              # Verificar si es matriz
+isequal(A,B)             # Comparar si son iguales
+
+==========================================================================

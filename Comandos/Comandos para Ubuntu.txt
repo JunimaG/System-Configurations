@@ -1,0 +1,248 @@
+=======================================
+LISTA COMPLETA DE COMANDOS PARA UBUNTU
+=======================================
+
+=========================================
+SISTEMA Y INFORMACIÓN
+=========================================
+
+uname -a                          # Información del kernel y sistema
+lsb_release -a                    # Versión de Ubuntu
+hostname                          # Nombre del equipo
+whoami                            # Usuario actual
+uptime                            # Tiempo encendido del sistema
+date                              # Fecha y hora actual
+cal                               # Calendario del mes
+
+APAGADO Y REINICIO:
+
+sudo shutdown -h now              # Apagar ahora
+sudo shutdown -r now              # Reiniciar ahora
+sudo reboot                       # Reiniciar
+sudo poweroff                     # Apagar
+
+=========================================
+ARCHIVOS Y DIRECTORIOS
+=========================================
+
+NAVEGACIÓN:
+
+pwd                               # Directorio actual
+ls                                # Listar archivos
+ls -l                             # Listado detallado
+ls -la                            # Listado con archivos ocultos
+cd /ruta/directorio               # Cambiar directorio
+cd ~                              # Ir al home
+cd ..                             # Subir un nivel
+
+MANIPULACIÓN DE ARCHIVOS:
+
+cp archivo1 archivo2              # Copiar archivos
+mv archivo1 archivo2              # Mover/renombrar
+rm archivo                        # Eliminar archivo
+rm -r directorio                  # Eliminar directorio recursivo
+mkdir directorio                  # Crear directorio
+rmdir directorio                  # Eliminar directorio vacío
+touch archivo                     # Crear archivo vacío
+
+VER CONTENIDO:
+
+cat archivo                       # Mostrar contenido completo
+less archivo                      # Ver contenido paginado
+head archivo                      # Primeras 10 líneas
+tail archivo                      # Últimas 10 líneas
+tail -f archivo                   # Seguir archivo en tiempo real
+
+BÚSQUEDA:
+
+find /ruta -name "patrón"         # Buscar archivos
+grep "texto" archivo              # Buscar texto en archivo
+grep -r "texto" /ruta             # Búsqueda recursiva
+locate archivo                    # Buscar archivo (más rápido)
+
+=========================================
+USUARIOS Y PERMISOS
+=========================================
+
+GESTIÓN DE USUARIOS:
+
+sudo adduser usuario              # Agregar usuario
+sudo deluser usuario              # Eliminar usuario
+sudo passwd usuario               # Cambiar contraseña
+who                               # Usuarios conectados
+w                                 # Información de usuarios
+
+PERMISOS:
+
+chmod 755 archivo                 # Cambiar permisos (numérico)
+chmod u+x archivo                 # Dar permiso ejecución al usuario
+chown usuario:grupo archivo       # Cambiar propietario
+chgrp grupo archivo               # Cambiar grupo
+
+SUDO Y PRIVILEGIOS:
+
+sudo comando                      # Ejecutar como superusuario
+sudo su                           # Cambiar a root
+exit                              # Salir de sesión root
+sudo -i                           # Login interactivo como root
+
+=========================================
+GESTIÓN DE PAQUETES
+=========================================
+
+APT:
+
+sudo apt update                   # Actualizar lista de paquetes
+sudo apt upgrade                  # Actualizar paquetes
+sudo apt install paquete          # Instalar paquete
+sudo apt remove paquete           # Eliminar paquete
+sudo apt autoremove               # Eliminar paquetes no usados
+sudo apt search "patrón"          # Buscar paquetes
+apt list --installed              # Listar paquetes instalados
+
+SNAP:
+
+sudo snap install app             # Instalar snap
+sudo snap remove app              # Eliminar snap
+snap list                         # Listar snaps instalados
+
+OTROS:
+
+dpkg -i paquete.deb               # Instalar paquete .deb
+dpkg -l                           # Listar paquetes instalados
+
+=========================================
+PROCESOS Y SISTEMA
+=========================================
+
+GESTIÓN DE PROCESOS:
+
+ps aux                            # Listar todos los procesos
+top                               # Monitor de procesos en tiempo real
+htop                              # Top mejorado (instalar primero)
+kill PID                          # Terminar proceso
+kill -9 PID                       # Forzar terminación
+pkill nombre                      # Terminar por nombre
+bg                                # Poner proceso en segundo plano
+fg                                # Traer proceso a primer plano
+
+MONITOREO DEL SISTEMA:
+
+free -h                           # Memoria RAM
+df -h                             # Espacio en disco
+du -sh directorio                 # Tamaño de directorio
+iostat                            # Estadísticas de E/S
+vmstat                            # Estadísticas de memoria virtual
+
+=========================================
+REDES
+=========================================
+
+INFORMACIÓN Y DIAGNÓSTICO:
+
+ip addr                           # Direcciones IP
+ifconfig                          # Interfaces de red (obsoleto)
+ping dominio                      # Probar conectividad
+traceroute dominio                # Ruta hacia un host
+netstat -tulpn                    # Puertos y conexiones
+ss -tulpn                         # Versión moderna de netstat
+
+TRANSFERENCIA DE ARCHIVOS:
+
+wget url                          # Descargar archivo
+curl -O url                       # Descargar archivo con curl
+scp archivo usuario@host:ruta     # Copiar por SSH
+rsync -av origen destino          # Sincronizar archivos
+
+SSH:
+
+ssh usuario@host                  # Conexión SSH
+ssh-keygen                        # Generar clave SSH
+ssh-copy-id usuario@host          # Copiar clave SSH
+
+=========================================
+COMPRESIÓN Y ARCHIVOS
+=========================================
+
+tar -czf archivo.tar.gz directorio # Comprimir con tar/gzip
+tar -xzf archivo.tar.gz           # Descomprimir tar/gzip
+zip archivo.zip directorio        # Comprimir con zip
+unzip archivo.zip                 # Descomprimir zip
+gzip archivo                      # Comprimir con gzip
+gunzip archivo.gz                 # Descomprimir gzip
+
+=========================================
+DESARROLLO Y PROGRAMACIÓN
+=========================================
+
+EDITORES DE TEXTO:
+
+nano archivo                      # Editor Nano
+vim archivo                       # Editor Vim
+gedit archivo                     # Editor gráfico Gedit
+code archivo                      # Visual Studio Code
+
+SISTEMA DE ARCHIVOS:
+
+mount                             # Sistemas de archivos montados
+sudo mount /dev/sda1 /mnt         # Montar dispositivo
+sudo umount /mnt                  # Desmontar
+sudo fdisk -l                     # Listar particiones
+lsblk                             # Listar dispositivos de bloque
+
+=========================================
+SEGURIDAD
+=========================================
+
+FIREWALL:
+
+sudo ufw status                   # Estado del firewall
+sudo ufw enable                   # Activar firewall
+sudo ufw disable                  # Desactivar firewall
+sudo ufw allow 22                 # Permitir puerto 22
+
+AUDITORÍA:
+
+last                              # Últimos logins
+sudo lastlog                      # Información de últimos logins
+sudo fail2ban-client status       # Estado de Fail2Ban
+
+=========================================
+DOCKER Y CONTENEDORES
+=========================================
+
+docker --version                  # Versión de Docker
+docker ps                         # Contenedores activos
+docker ps -a                      # Todos los contenedores
+docker images                     # Imágenes disponibles
+docker pull imagen                # Descargar imagen
+docker run imagen                 # Ejecutar contenedor
+
+=========================================
+UTILIDADES DIVERSAS
+=========================================
+
+history                           # Historial de comandos
+!!                                # Repetir último comando
+!comando                          # Ejecutar último "comando"
+alias                             # Listar alias
+man comando                       # Manual del comando
+whatis comando                    # Descripción breve
+which comando                     # Ruta del ejecutable
+whereis comando                   # Ubicación del comando
+
+=========================================
+ATAJOS DE TECLADO ÚTILES
+=========================================
+
+Tab                               # Autocompletar
+Ctrl + C                          # Cancelar comando actual
+Ctrl + D                          # Cerrar terminal
+Ctrl + Z                          # Pausar proceso
+Ctrl + R                          # Buscar en historial
+Ctrl + L                          # Limpiar pantalla
+Ctrl + A                          # Ir al inicio de línea
+Ctrl + E                          # Ir al final de línea
+
+======================================================================
+

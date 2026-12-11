@@ -1,0 +1,106 @@
+=========================================
+LISTA COMPLETA DE COMANDOS PARA GEOGEBRA
+=========================================
+
+1. CONSTRUCCIÓN DE PUNTOS
+-------------------------
+Punto[<Objeto>]                             - Punto en objeto (recta, circunferencia)
+PuntoMedio[<Punto1>, <Punto2>]              - Punto medio entre dos puntos
+PuntoMedio[<Segmento>]                      - Punto medio de un segmento
+Interseca[<Objeto1>, <Objeto2>]             - Puntos de intersección
+Interseca[<Objeto>, <Objeto>, <Índice>]     - Punto de intersección específico
+Punto[<Objeto>, <Parámetro>]                - Punto en objeto con parámetro (0-1)
+Vector[<Punto1>, <Punto2>]                  - Vector entre dos puntos
+PuntoComplex[<Número>]                      - Punto desde número complejo
+                                                  
+2. RECTAS, SEMIRRECTAS Y SEGMENTOS            
+----------------------------------                  
+Recta[<Punto1>, <Punto2>]                   - Recta por dos puntos
+Recta[<Punto>, <Vector>]                    - Recta por punto con vector director
+Semirrecta[<Punto1>, <Punto2>]              - Semirrecta desde punto
+Segmento[<Punto1>, <Punto2>]                - Segmento entre puntos
+Segmento[<Punto>, <Longitud>]               - Segmento con longitud dada
+RectaTangente[<Punto>, <Cónica>]            - Recta tangente a cónica
+Mediatriz[<Segmento>]                       - Mediatriz de segmento
+Mediatriz[<Punto1>, <Punto2>]               - Mediatriz entre dos puntos
+Bisectriz[<Punto1>, <Punto2>, <Punto3>]     - Bisectriz de ángulo
+Bisectriz[<Recta1>, <Recta2>]               - Bisectriz entre rectas
+Recta[<Punto>, <Recta>]                     - Recta paralela
+Perpendicular[<Punto>, <Recta>]             - Recta perpendicular
+Perpendicular[<Punto>, <Vector>]            - Perpendicular a vector
+                                                   
+3. POLÍGONOS Y CÍRCULOS                             
+-----------------------                            
+Polígono[<Punto1>, <Punto2>, ...]                      - Polígono con puntos
+Polígono[<Punto1>, <Punto2>, <Número>]                 - Polígono regular
+Circunferencia[<Punto1>, <Punto2>]                     - Circunferencia centro-punto
+Circunferencia[<Punto>, <Radio>]                       - Circunferencia centro-radio
+Circunferencia[<Punto1>, <Punto2>, <Punto3>]           - Circunferencia por 3 puntos
+Círculo[<Punto>, <Radio>]                              - Círculo (área)
+ArcoCircuncircular[<Punto1>, <Punto2>, <Punto3>]       - Arco por 3 puntos
+Arco[<Centro>, <Punto1>, <Punto2>]                     - Arco con centro
+Sector[<Centro>, <Punto1>, <Punto2>]                   - Sector circular
+Elipse[<Foco1>, <Foco2>, <Semieje>]                    - Elipse
+Hipérbola[<Foco1>, <Foco2>, <Semieje>]                 - Hipérbola
+Parábola[<Foco>, <RectaDirectriz>]                     - Parábola
+                                                     
+4. TRANSFORMACIONES GEOMÉTRICAS                            
+-------------------------------                       
+Refleja[<Objeto>, <Recta>]                  - Reflexión sobre recta
+Refleja[<Objeto>, <Punto>]                  - Reflexión sobre punto
+Rota[<Objeto>, <Ángulo>]                    - Rotación alrededor del origen
+Rota[<Objeto>, <Ángulo>, <Punto>]           - Rotación alrededor de punto
+Traslada[<Objeto>, <Vector>]                - Traslación por vector
+Dilata[<Objeto>, <Factor>, <Punto>]         - Dilatación desde punto
+Homotecia[<Objeto>, <Factor>, <Punto>]      - Homotecia desde punto
+                                                           
+5. CÁLCULOS Y MEDIDAS                                              
+----------------------                                           
+Distancia[<Punto1>, <Punto2>]               - Distancia entre puntos
+Distancia[<Punto>, <Objeto>]                - Distancia punto-objeto
+Longitud[<Objeto>]                          - Longitud de segmento/perímetro
+Perímetro[<Polígono>]                       - Perímetro de polígono
+Área[<Objeto>]                              - Área de figura
+Pendiente[<Recta>]                          - Pendiente de recta
+Ángulo[<Objeto1>, <Objeto2>]                - Ángulo entre objetos
+Ángulo[<Punto1>, <Punto2>, <Punto3>]        - Ángulo con vértice
+Radio[<Cónica>]                             - Radio de circunferencia
+                                                          
+6. FUNCIONES Y CÁLCULO                                         
+----------------------                                 
+f(x) = <Expresión>                          - Define función
+Raíz[<Polinomio>]                           - Raíces de polinomio
+Raíz[<Función>, <Inicio>, <Fin>]            - Raíz en intervalo
+Extremo[<Polinomio>]                        - Extremos locales
+PuntoDeInflexión[<Polinomio>]               - Puntos de inflexión
+Integral[<Función>]                         - Integral indefinida
+Integral[<Función>, <Inicio>, <Fin>]        - Integral definida
+Derivada[<Función>]                         - Derivada de función
+Derivada[<Función>, <Orden>]                - Derivada de orden n
+Limite[<Función>, <Valor>]                  - Límite en punto
+LimiteSuperior[<Función>, <Valor>]          - Límite por derecha
+LimiteInferior[<Función>, <Valor>]          - Límite por izquierda
+Suma[<Lista>]                               - Suma de elementos
+Producto[<Lista>]                           - Producto de elementos
+MCD[<Número1>, <Número2>]                   - Máximo Común Divisor
+MCM[<Número1>, <Número2>]                   - Mínimo Común Múltiplo
+                                                                  
+7. LISTAS Y SECUENCIAS                                                   
+----------------------                                  
+Lista[<Objeto1>, <Objeto2>, ...]                           - Crea lista
+Secuencia[<Expresión>, <Variable>, <Inicio>, <Fin>]        - Secuencia
+Elemento[<Lista>, <Posición>]                              - Elemento de lista
+Añade[<Lista>, <Objeto>]                                   - Añade a lista
+Elimina[<Lista>, <Objeto>]                                 - Elimina de lista
+                                                                
+8. LÓGICOS Y BOOLEANOS                                               
+----------------------                                              
+Si[<Condición>, <Entonces>, <SiNo>]         - Condicional
+IntersecaRegion[<Objeto1>, <Objeto2>]       - Intersección de regiones
+
+NOTAS:
+- Usar Barra de Entrada para escribir comandos
+- Sintaxis: NombreComando[<Argumento1>, <Argumento2>]
+- GeoGebra muestra sugerencias al escribir
+===============================================================
+
