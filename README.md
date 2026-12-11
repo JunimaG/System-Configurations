@@ -22,7 +22,7 @@ Configuraciones relacionadas con compiladores, herramientas y entornos de progra
 - Python: intérpretes, entornos virtuales y herramientas científicas.
 - Arduino: configuración de placas y herramientas de desarrollo.
 - Node.js: configuración del entorno y herramientas de ejecución.
-## Sistemas operativos y comandos
+## Comandos de Sistemas operativos y programas 
 Colección de archivos de texto (.txt) con comandos, instrucciones y procedimientos de administración, configuración y mantenimiento de diferentes sistemas operativos.
 - Ubuntu: comandos de terminal, administración de paquetes y configuración del sistema.
 - Fedora: comandos de terminal, gestión de paquetes mediante DNF y administración del sistema.
