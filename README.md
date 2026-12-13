@@ -26,7 +26,6 @@ Configuraciones relacionadas con compiladores, herramientas y entornos de progra
 Colección de archivos de texto (.txt) con comandos, instrucciones y procedimientos de administración, configuración y mantenimiento de diferentes sistemas operativos.
 - Ubuntu: comandos de terminal, administración de paquetes y configuración del sistema.
 - Fedora: comandos de terminal, gestión de paquetes mediante DNF y administración del sistema.
-- Windows: comandos de CMD y PowerShell, configuración y mantenimiento del sistema.
 
 # Mantenimiento y actualización
 El contenido se actualiza progresivamente mediante la incorporación de nuevas configuraciones, comandos, herramientas y mejoras en los recursos existentes.
